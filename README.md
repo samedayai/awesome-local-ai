@@ -37,6 +37,7 @@ Point-and-click apps: download, pick a model, chat. No terminal needed.
 - [Jan](https://github.com/janhq/jan) - Open-source ChatGPT-style app that runs models 100% offline, with a built-in model hub.
 - [KoboldCpp](https://github.com/LostRuins/koboldcpp) - One-file program for running GGUF models with a chat and story-writing interface; popular for creative writing.
 - [LM Studio](https://lmstudio.ai) - Polished free app for Windows, Mac and Linux: search Hugging Face, download a model and chat. Not open source, but [its CLI is](https://github.com/lmstudio-ai/lms).
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Desktop workspace for using agents with local files and a compatible local model endpoint. The packaged app requires sign-in, and fully offline use requires a source build.
 - [Pinokio](https://github.com/pinokiocomputer/pinokio) - One-click installer and launcher for many open-source AI apps, so you skip the setup steps.
 - [Strata](https://github.com/Niko1221/Strata) - Free one-click app that runs big mixture-of-experts models on modest hardware by sharing the work between GPU, RAM and SSD; the less memory you have, the slower it gets. ([our guide](https://samedayai.co/guides/strata?utm_source=github&utm_medium=awesome&utm_campaign=awesome-local-ai))
 - [Text Generation WebUI](https://github.com/oobabooga/textgen) - Feature-rich app for local LLMs with many backends, extensions and fine control over settings.
